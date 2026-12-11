@@ -1,12 +1,12 @@
 {
   "extName": {
-    "message": "Speed Dial: Groups & Tiles"
+    "message": "Speed Dial: New Tab with Groups & Visual Bookmarks"
   },
   "extShortName": {
     "message": "Speed Dial"
   },
   "extDescription": {
-    "message": "A fast, beautiful new tab speed dial with groups, colours and your own tile images. Crafted By Bash."
+    "message": "Speed dial new tab page: visual bookmarks in color-coded groups, custom tile images, bookmarks bar and backups. No ads, no account."
   },
   "actionTitle": {
     "message": "Add this page to Speed Dial"

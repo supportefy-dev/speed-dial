@@ -4,28 +4,48 @@ Draft copy for owner review. Confirm the submitted build, public links, privacy 
 
 ## Name
 
-Speed Dial: Groups & Tiles
+Speed Dial: New Tab with Groups & Visual Bookmarks
+
+The name and short description come from `_locales/en/messages.json` (`extName`, `extDescription`), so they change only with a new package. The detailed description below is pasted into the dashboard.
 
 ## Short description
 
-Customize Chrome's new tab with site groups, tile images, quick search, and local backup and restore.
+Speed dial new tab page: visual bookmarks in color-coded groups, custom tile images, bookmarks bar and backups. No ads, no account.
 
 ## Detailed description
 
-Speed Dial turns a new Chrome tab into an organized home for the sites you use. Group links by purpose, choose their colors and tile images, and switch between a compact Tabs layout and an expanded Sections layout.
+Plain text for the dashboard field (the store shows no Markdown).
 
-- Add sites from the new tab page, toolbar button, or right-click menu.
-- Arrange tiles and groups by dragging them.
-- Use Chrome's cached site icons, your uploaded images, linked images, or simple letter tiles.
-- Filter saved sites from the search box or send a search to your default engine.
-- Choose light, dark, or automatic theme, tile size, and an optional background image.
-- Export a JSON backup and restore your setup on another browser or computer.
+```
+Speed Dial replaces Chrome's new tab page with a fast, clean speed dial of your favorite sites. Save them as visual bookmarks, sort them into color-coded groups, and open any site in one click from every new tab.
 
-Groups, tiles, settings, uploaded images, and the background are stored in Chrome's local extension storage. If **Fetch missing site icons** is enabled and Chrome has no icon for a site, Speed Dial can ask Google's favicon service for that site's origin. You can turn this lookup off in Settings. A linked tile image loads from the image host you specify. Searching the web uses your default search engine.
+WHY SPEED DIAL
+- No ads, no sponsored tiles, no account and no sign-in.
+- Your groups, tiles and images are saved in your browser, not on a server.
+- Fast: tiles, groups and your background appear together the moment a new tab opens.
 
-Free to use with up to 3 groups. Speed Dial Pro is an optional one-time purchase ($3.99, $2.99 launch price until 31 October 2026) that unlocks unlimited groups and every future Pro feature. Early bird: Pro is free forever for the first 100 users. Email bash@supportefy.com to claim your key.
+FEATURES
+- Groups: color-coded groups shown as tabs or as collapsible sections. Drag to reorder tiles and groups.
+- Visual bookmarks: give each tile the site's icon, an image you upload, an image link or a letter.
+- Quick add: the + tile, the toolbar button, the right-click menu, or drag a link onto the grid.
+- Import your most visited sites to fill your speed dial in one click.
+- Bookmarks bar (optional): your browser's bookmarks bar, folders included, at the top of the page.
+- Search: type to filter your saved sites, press Enter to search the web with your default search engine.
+- Themes: light, dark or automatic, adjustable tile size, and your own background image.
+- Backup and restore: export everything to a file and restore it on another computer. Deletes and restores can be undone.
+- Keyboard friendly: F2 edits the focused site, Ctrl+Enter opens a site in a background tab.
 
-Chrome 116 or newer is required. Speed Dial replaces Chrome's new tab page after installation.
+WORKS IN
+Chrome and Microsoft Edge 116 or newer, and other Chromium browsers such as Brave. In Opera and Arc, open Speed Dial from the toolbar button.
+
+PRIVACY
+Groups, tiles, settings, uploaded images and the background are stored in the browser's local extension storage. Speed Dial has no analytics and no server of its own. If you turn on "Fetch missing site icons" and the browser has no icon for a site, Speed Dial asks Google's favicon service for that site's address (origin only); it is off by default. A linked tile image loads from the image host you choose. Web searches use your default search engine.
+
+SPEED DIAL PRO
+Free to use with up to 3 groups. Speed Dial Pro is an optional one-time purchase of $3.99, paid through PayPal, that unlocks unlimited groups and every future Pro feature. Early bird: Pro is free forever for the first 100 users. Email bash@supportefy.com to claim your key.
+
+Speed Dial replaces your new tab page after installation. Crafted by Bash at Supportefy LLC.
+```
 
 Store dashboard: declare that the item has in-app purchases (paid through PayPal, outside the Chrome Web Store).
 

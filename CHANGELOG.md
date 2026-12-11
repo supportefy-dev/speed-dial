@@ -2,6 +2,13 @@
 
 All notable changes to Speed Dial are documented in this file.
 
+## 1.3.1 - 2026-12-11
+
+### Changed
+
+- The extension is now named **Speed Dial: New Tab with Groups & Visual Bookmarks**, with a store summary that says what it does: a speed dial new tab page with visual bookmarks in color-coded groups, custom tile images, a bookmarks bar and backups, with no ads and no account. The short name stays "Speed Dial". No change to how the extension works.
+- The store listing copy drops the launch price that ended on 31 October 2026 and lists the bookmarks bar and most-visited import.
+
 ## 1.3.0 - 2026-11-26
 
 ### Added

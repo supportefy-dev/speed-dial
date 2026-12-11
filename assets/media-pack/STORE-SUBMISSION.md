@@ -1,6 +1,6 @@
 # Store submission sheet
 
-Paste-ready answers for the Chrome Web Store and Microsoft Edge Add-ons dashboards, for Speed Dial 1.2.1. Every answer matches the current code; if the code changes, update this sheet in the same commit.
+Paste-ready answers for the Chrome Web Store and Microsoft Edge Add-ons dashboards, for Speed Dial 1.3.1. Every answer matches the current code; if the code changes, update this sheet in the same commit.
 
 ## Before you start
 
@@ -13,12 +13,12 @@ Paste-ready answers for the Chrome Web Store and Microsoft Edge Add-ons dashboar
 
 ## Store listing
 
-**Name:** Speed Dial: Groups & Tiles (the manifest name; the short name stays "Speed Dial")
+**Name:** Speed Dial: New Tab with Groups & Visual Bookmarks (the manifest name; the short name stays "Speed Dial")
 
-**Summary** (132 characters max; this one is 106):
+**Summary** (132 characters max; this one is 131, and it is the manifest description, so it changes only with a new package):
 
 ```
-A customizable new tab: color-coded groups of sites, your own tile images, quick search and local backups.
+Speed dial new tab page: visual bookmarks in color-coded groups, custom tile images, bookmarks bar and backups. No ads, no account.
 ```
 
 **Description:** copy the "Detailed description" from [STORE-LISTING-COPY.md](STORE-LISTING-COPY.md), including the paragraph on Speed Dial Pro and the early-bird offer.
@@ -87,7 +87,7 @@ Speed Dial replaces the new tab page with the user's own dial of website shortcu
 
 - **Visibility:** Public
 - **Regions:** All regions
-- **Payments:** choose **Contains in-app purchases**, not "Free of charge". It's one choice or the other, and "Free of charge" means the item has no way to buy anything. Speed Dial Pro is an optional one-time purchase ($3.99; $2.99 launch price until 31 October 2026) paid through PayPal outside the store. The free version keeps every feature with up to 3 groups.
+- **Payments:** choose **Contains in-app purchases**, not "Free of charge". It's one choice or the other, and "Free of charge" means the item has no way to buy anything. Speed Dial Pro is an optional one-time purchase ($3.99) paid through PayPal outside the store. The free version keeps every feature with up to 3 groups.
 
 ## Notes for the reviewer
 

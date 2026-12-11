@@ -8,7 +8,7 @@
 <h1 align="center">Speed Dial</h1>
 
 <p align="center">
-  A customizable Chrome new tab for your favorite sites. Organize links into color-coded groups, choose your own tile images, and move your setup with a local backup file.
+  A fast Chrome new tab page with a speed dial of your favorite sites. Save visual bookmarks in color-coded groups, choose your own tile images, and move your setup with a local backup file. No ads, no account.
 </p>
 
 <p align="center">
